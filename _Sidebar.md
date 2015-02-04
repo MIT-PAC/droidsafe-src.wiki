@@ -2,6 +2,7 @@
 * Introduction
 * Getting Started
   * Installation
+    * Requirements
     * [Installing Droidsafe](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installing-Droidsafe)
     * [Installing Droidsafe Eclipse Plugin](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installing-Droidsafe-Eclipse-Plugin)
    * [Running Droidsafe on an Application](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Running-Droidsafe-on-an-Application)
