@@ -4,8 +4,10 @@
   * Mac OS X, or
   * Linux
 
-* Dependencies
-  * Git - for obtaining Droidsafe from GitHub
-  * Ant - for building Droidsafe
-  * Java 1.7 - for compiling and running Droidsafe
-  * Eclipse 4.2 or above - for hosting the Droidsafe's User Interface
+* Software Dependencies
+  * Git
+  * Ant
+  * Python 2.6+
+  * Java 1.7
+  * Android SDK 19
+  * Eclipse 4.2+
