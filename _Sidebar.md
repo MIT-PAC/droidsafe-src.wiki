@@ -3,6 +3,6 @@
 * Getting Started
   * [Installation](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installation)
   * [Running Droidsafe on an Application](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Running-Droidsafe-on-an-Application)
-  * [Running Droidsafe Eclipse Plugin]
+  * [Running Droidsafe Eclipse Plugin](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Running-Droidsafe-Eclipse-Plugin)
   * [Analyzing an Application with the Droidsafe Eclipse Plugin]
 
