@@ -11,11 +11,3 @@
   * Java 1.7
   * Android SDK 19
   * Eclipse 4.2+
-
-* Environment Variables
-
-  * `ANDROID_SDK_HOME` - the root of the android sdk
-    * DroidSafe currently requires Android API 19
-
-  * `DROIDSAFE_SRC_HOME` - the root of the project
-
