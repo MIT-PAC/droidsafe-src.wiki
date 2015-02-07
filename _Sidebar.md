@@ -1,5 +1,5 @@
 ## Table of Contents
-* [Introduction](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Introduction)
+* [Introduction](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Home)
 * Getting Started
   * Installation
     * [Requirements](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Requirements)
