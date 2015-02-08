@@ -1,6 +1,6 @@
 ## Getting Started
 
-### Contents
+**Contents**
 
 * [Requirements](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Requirements)
 * [Installing Droidsafe](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installing-Droidsafe)
