@@ -1,5 +1,18 @@
 Welcome to the droidsafe-src wiki!
 
-## Introduction
+## Overview
 
 The DroidSafe project develops novel program analysis techniques to diagnose and remove malicious code from Android mobile applications. The core of our system is a sound static analysis that can prove important properties of sensitive program behaviors before the programs appear in an application marketplace. Our system greatly improves the guarantees, efficiency, and effectiveness of malware diagnosis.The DroidSafe project develops novel program analysis techniques to diagnose and remove malicious code from Android mobile applications. The core of our system is a sound static analysis that can prove important properties of sensitive program behaviors before the programs appear in an application marketplace. Our system greatly improves the guarantees, efficiency, and effectiveness of malware diagnosis.
+
+The rest of this document is organized as follows.  You can also use the **Table of Contents** on the right sidebar to navigate to particular sections.
+
+## Getting Started
+  * Installation
+    * [Requirements](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Requirements)
+    * [Installing the Droidsafe Analyzer](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installing-Droidsafe)
+    * [Installing the Droidsafe Eclipse Plugin](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installing-Droidsafe-Eclipse-Plugin)
+  * [Using Droidsafe](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Using-Droidsafe)
+    * [Running the Droidsafe Analyzer](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Running-Droidsafe)
+      * [Running the Droidsafe Analyzer on an Android App with Source](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Running-Droidsafe-on-an-Android-Source)
+      * [Running the Droidsafe Analyzer on an Android App with APK](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Running-Droidsafe-on-an-Android-APK)
+    * [Running the Droidsafe Eclipse Plugin](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Running-Droidsafe-Eclipse-Plugin)
