@@ -1,13 +1,7 @@
 ## Installing Droidsafe
 
-To install Droidsafe you need git and ant.
+Installing Droidsafe consists of two steps:
 
-1. Clone the Droidsafe repository from GitHub to a local directory.
+  1. [Installing the Droidsafe Analyzer](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installing-Droidsafe-Analyzer)
 
-2. Set the environment variable
-  * `DROIDSAFE_SRC_HOME` - the root directory of the local Droidsafe repository.
-
-3. Build Droidsafe by execute the following ant command from the Droidsafe installation directory.
-```
-  ant compile
-```
+  2. [Installing the Droidsafe Eclipse Plugin](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installing-Droidsafe-Eclipse-Plugin)
