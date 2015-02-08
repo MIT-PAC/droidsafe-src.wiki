@@ -10,7 +10,7 @@
   * Python 2.6+
   * Java 1.7
   * Android SDK 19
-  * Eclipse 4.3+ with the Android ADT Plugin installed. See [Installing the Eclipse Plugin](http://developer.android.com/sdk/installing/installing-adt.html) for instructions on installing the ADT plugin.
+  * Eclipse 4.3+ with the Android ADT Plugin installed. See [Installing the ADT Plugin](http://developer.android.com/sdk/installing/installing-adt.html) for instructions on installing the ADT plugin.
 
 * Required Environment Variables
   * `ANDROID_SDK_HOME` - set to the root of the android sdk
