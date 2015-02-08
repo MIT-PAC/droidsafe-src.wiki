@@ -6,10 +6,10 @@ The DroidSafe project develops novel program analysis techniques to diagnose and
 
 The rest of this document is organized as follows.  You can also use the **Table of Contents** on the right sidebar to navigate to particular sections.
 
-## Getting Started
+* [Getting Started](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Getting-Started)
   * [Requirements](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Requirements)
-  * Installing Droidsafe
-    * [Installing the Droidsafe Analyzer](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installing-Droidsafe)
+  * [Installing Droidsafe](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installing-Droidsafe)
+    * [Installing the Droidsafe Analyzer](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installing-Droidsafe-Analyzer)
     * [Installing the Droidsafe Eclipse Plugin](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installing-Droidsafe-Eclipse-Plugin)
   * [Using Droidsafe](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Using-Droidsafe)
     * [Running the Droidsafe Analyzer](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Running-Droidsafe)
