@@ -161,13 +161,13 @@ indicates that there is an info flow in the app from the ```UNIQUE_IDENTIFIER```
 
   * **Sink method calls**
 
-    Expanding a source category -> sink category at the top level, you will get a list of sink method calls in the sink category that some sources in the source category can flow to.  For example, a second level node under the top level node above
+    Expanding a **source category -> sink category** node at the top level, you will get a list of sink method calls in the sink category that some sources in the source category can flow to.  For example, a second level node under the top level node above
 
     ```
     AbstractHttpClient execute (HttpUriRequest)
     ```
 
-    denotes a sink method call in the NETWORK info category where a source in the UNIQUE_IDENTIFIER info category can flow to.
+    denotes a sink method call in the ```NETWORK``` info category where a source in the ```UNIQUE_IDENTIFIER``` info category can flow to.
 
 * Clicking on a method call will update the contents of **Info Flow Details** view, ** Values** view, and **Points To Info** view to the corresponding information on the selected method call. The file location for the method call will also be opened in the editor.
 
@@ -183,9 +183,9 @@ indicates that there is an info flow in the app from the ```UNIQUE_IDENTIFIER```
 
   * The **Editor** reveals and highlights the file location corresponding to this sink method call.
 
-  **[Figure 2]** shows the updated contents in the other Droidsafe views and in the editor when an sink method call
+  **[Figure 2]** shows the updated contents in the other Droidsafe views and in the editor when a sink method call
   ```
-  AbstractHttpClient execute (HttpUriRequest)
+  Activity startActivityForResult (Intent, int)
   ```
   in the info flow summary outline is selected.
 
