@@ -7,7 +7,7 @@ In this section, we will show how to run the Droidsafe Eclipse Plugin to navigat
   ```
 as our walkthrough example.  If you have not yet run the Droidsafe analyzer on this app, please do so by following the instructions in the section [Running the Droidsafe Analyzer on an Android App with Source](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Running-Droidsafe-on-an-Android-Source).
 
-#### 1. Open the Droidsafe Perspective
+#### Open the Droidsafe Perspective
 
 In Eclipse, open the **Droidsafe** perspective:
 
@@ -22,13 +22,13 @@ In Eclipse, open the **Droidsafe** perspective:
   * Points To Info - displaying the points-to results
   * Indicator - displaying results from various tools that indicate areas of the code that should be examines
 
-#### 2. Create a New Android Project for the Android Application.
+#### Create a New Android Project for the Android Application
 
   * Click on **File** > **New** > **Project** > **Other** > **Android** > **Android Project from Existing Code**. 
   * Browse and select the Android apps ```$DROIDSAFE_SRC_HOME/android-apps/examples/PickContacts``` and click finish. 
   * The Android project should build in Eclipse without errors. If not, check the Android version of the app. Right click on the app in the project explorer and under the **Android Tools** context menu, try using **Fix Project Properties**.
 
-#### 3. Inspect the Security Specification
+#### Inspect the Security Specification
 
 * **Open the security spec outline view**
 
@@ -117,7 +117,9 @@ In Eclipse, open the **Droidsafe** perspective:
 
   * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/search.png) in the toolbar
 
-    A search dialog will appear on the top of the security spec outline, allowing you to enter search strings and to navigate among the search results. 
+    A search dialog will appear on the top of the security spec outline, allowing you to enter search strings and to navigate among the search results.
+
+    ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/search-dialog.png)
 
   * Enter a search string ```onclick``` in the Search input box and then hit ```return```
 
@@ -129,9 +131,9 @@ In Eclipse, open the **Droidsafe** perspective:
 
   * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/close.png) to exit search.
 
-#### 4. Inspect the Information Flow summary
+#### Inspect the Information Flow summary
 
-* ** Open the information flow summary view**
+* **Open the information flow summary view**
 
   * Click on the tab **Info Flow Summary** in the left window pane to open the info flow summary outline view
 
@@ -193,7 +195,9 @@ indicates that there is an info flow in the app from the ```UNIQUE_IDENTIFIER```
 
   * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/search.png) in the toolbar
 
-    A search dialog will appear on the top of the security spec outline, allowing you to enter search strings and to navigate among the search results. 
+    A search dialog will appear on the top of the info flow summary outline, allowing you to enter search strings and to navigate among the search results.
+
+    ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/search-dialog.png)
 
   * Enter a search string ```forresult``` in the Search input box and then hit ```return```
 
@@ -204,4 +208,3 @@ indicates that there is an info flow in the app from the ```UNIQUE_IDENTIFIER```
   * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/up.png) to navigate to the previous occurrence
 
   * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/close.png) to exit search.
-
