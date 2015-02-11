@@ -4,7 +4,7 @@ Welcome to the droidsafe-src wiki!
 
 The DroidSafe project develops novel program analysis techniques to diagnose and remove malicious code from Android mobile applications. The core of our system is a sound static analysis that can prove important properties of sensitive program behaviors before the programs appear in an application marketplace. Our system greatly improves the guarantees, efficiency, and effectiveness of malware diagnosis.The DroidSafe project develops novel program analysis techniques to diagnose and remove malicious code from Android mobile applications. The core of our system is a sound static analysis that can prove important properties of sensitive program behaviors before the programs appear in an application marketplace. Our system greatly improves the guarantees, efficiency, and effectiveness of malware diagnosis.
 
-The rest of this document is organized as follows.  You can also use the **Table of Contents** on the right sidebar to navigate to particular sections.
+The rest of this document is organized as follows.  You can also use the right sidebar to navigate to particular sections.
 
 * [Getting Started](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Getting-Started)
   * [Requirements](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Requirements)
