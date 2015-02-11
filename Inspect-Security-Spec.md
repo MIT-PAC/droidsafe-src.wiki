@@ -1,0 +1,103 @@
+## Inspect the Security Specification
+
+* **Open the security spec outline view**
+
+  * Click on the tab **Security Spec Outline** in the left window pane to open the security spec outline view. 
+
+    You can move the window around by clicking on the tab and dragging it into another panel.
+
+  ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/PickContacts-spec.png)
+  **[Figure 1]**
+
+  In **[Figure 1]**, the left window pane displays the security specification for the app PickContacts. 
+
+* **Expand or collapse the security spec outline**
+
+  Click on the following icons in the toolbar to expand or collapse the security spec outline:
+
+  * ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/expandall.png) - expanding the outline to show all the levels
+
+  * ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/collapseall.png) - collapsing the outline to show only the top level
+
+* **Nodes in the security spec outline**
+
+    * **Entry points**
+
+      The security specifications is organized by security relevant Android events (**entry points**) that could fire during the execution of the application. By default, the display places the **entry points** at the top level. For example, a top level node
+
+      ```
+      PickContact onActivityResult (int, int, Intent)
+      ```
+      represents an **entry point** that is an event handler method.
+
+    * **API method calls**
+
+      For each **entry point** in the security spec, there is a set of security relevant Android **API method calls** that can be made from code reachable from the event handler. These **API method calls** are displayed at the second level under the corresponding **entry point**. For example, a second level node under the top level node above
+
+      ```
+      AbstractHttpClient execute (HttpUriRequest)
+      ```
+    represents an API method call reachable from the entry point ```PickContact onActivityResult(int, int, Intent)```.
+
+* **The information flow indicator in the security spec outline**
+
+  When the image associated with a node is ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/red-android-with-info.png), it indicates that there is potentially tainted information flowing through this node.  
+
+* **Select a node from the security spec outline**
+
+  Clicking on an outline node representing an entry point or an API method call will cause the other Droidsafe views and the editor to be updated accordingly.
+  * The **Info Flow Details** view shows detailed info flow analysis results computed for this method. 
+  * The **Values** view shows the value analysis results computed for this method.
+  * The **Points To Info** view shows the pointer analysis results computed for this method.
+  * The **Editor** reveals and highlights the file location corresponding to this entry point or API method call.
+
+  **[Figure 1]** shows the updated contents in the other Droidsafe views and in the editor when an API method call
+  ```
+  AbstractHttpClient execute (HttpUriRequest)
+  ```
+  in the security spec is selected.
+
+* **Multiple occurrences of an entry point or a API method call**
+
+  Droidsafe performs various context-sensitive analyses. When the analysis results (e.g. resolved values) differ in different contexts, there will be multiple entries to denote the node in different contexts.  For example, there are four nodes on the top level for the entry point
+  ```
+  PickContact$ResultDisplayer onClick (View)
+  ```
+  Clicking on each of these nodes and examining the contents in the Values view, we can see that they represents ```onClick``` events on four different buttons: ```Pick an Address```, ```Pick a Phone```, ```Pick a Persion```, and ```Pick a Contact```.
+
+* **Sort the security spec outline**
+
+  * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Sort** > **Sort by Class Name**
+
+    This will sort the nodes at each level according to the declaring class name of the corresponding methods or method calls.
+
+* **Change the type of nodes to display at the top level of the security spec outline**
+
+  * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Top Level Node** > **API Methods (Output)**
+
+    This will re-organize the outline so that the API method calls (output events) will be placed at the top level and the entry points (input events) will be placed at the second level.
+
+* **Change the verbosity of the node labels in the security spec outline**
+
+  * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Method Label** > **Long Label**
+
+    This will change the node labels in the security spec outline to the *long* version of the method signatures.
+
+* **Search the security spec outline**
+
+  * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/search.png) in the toolbar
+
+    A search dialog will appear on the top of the security spec outline, allowing you to enter search strings and to navigate among the search results.
+
+    ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/search-dialog.png)
+
+  * Enter a search string ```onclick``` in the Search input box and then hit ```return```
+
+    A case-insensitive search will be performed on the security spec outline. When finished, the search status will show ```(1 of 4)```, meaning that four occurrences of ```onclick``` in the outline are found and the current search position is at the first occurrence.  The current occurrence is highlighted red, and the remaining occurrences are highlighted yellow.
+
+  * Hit ```return``` or click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/down.png) to navigate to the next occurrence
+
+  * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/up.png) to navigate to the previous occurrence
+
+  * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/close.png) to exit search.
+
