@@ -16,3 +16,8 @@ The rest of this document is organized as follows.  You can also use the **Table
       * [Running the Droidsafe Analyzer on an Android App with Source](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Running-Droidsafe-on-an-Android-Source)
       * [Running the Droidsafe Analyzer on an Android App with APK](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Running-Droidsafe-on-an-Android-APK)
     * [Running the Droidsafe Eclipse Plugin](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Running-Droidsafe-Eclipse-Plugin)
+      * [Open the Droidsafe Perspective](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Open-Droidsafe-Perspective)
+      * [Create or Select an Android Project](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Create-or-Select-Android-Project)
+      * [Inspect the Security Spec](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-Security-Spec)
+      * [Inspect the Info Flow summary](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-Info-Flow-Summary)
+      * [Inspect the Indicators](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-Indicators)
