@@ -95,9 +95,9 @@
 
     A case-insensitive search will be performed on the security spec outline. When finished, the search status will show ```(1 of 4)```, meaning that four occurrences of ```onclick``` in the outline are found and the current search position is at the first occurrence.  The current occurrence is highlighted red, and the remaining occurrences are highlighted yellow.
 
-  * Hit ```return``` or click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/down.png) to navigate to the next occurrence
+  * Hit ```return``` or click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/next.png) to navigate to the next occurrence
 
-  * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/up.png) to navigate to the previous occurrence
+  * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/prev.png) to navigate to the previous occurrence
 
-  * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/close.png) to exit search.
+  * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/close.gif) to exit search.
 

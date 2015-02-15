@@ -21,3 +21,4 @@ The rest of this document is organized as follows.  You can also use the right s
       * [Inspect the Security Spec](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-Security-Spec)
       * [Inspect the Info Flow summary](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-Info-Flow-Summary)
       * [Inspect the Indicators](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-Indicators)
+      * [Inspect the Source Code](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-Source-Code)
