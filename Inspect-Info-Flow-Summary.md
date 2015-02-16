@@ -5,9 +5,9 @@
   * Click on the tab **Info Flow Summary** in the left window pane to open the info flow summary outline view
 
   ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/PickContacts-infoflow.png)
-  **[Figure 2]**
+  **[Figure 3]**
 
-  In **[Figure 2]**, the left window pane displays the info flow summary for the app PickContacts. 
+  In **[Figure 3]**, the left window pane displays the info flow summary for the app PickContacts. 
 
 * **Expand or collapse the info flow summary outline**
 
@@ -50,7 +50,7 @@ indicates that there is an info flow in the app from the ```UNIQUE_IDENTIFIER```
 
   * The **Editor** reveals and highlights the file location corresponding to this sink method call.
 
-  **[Figure 2]** shows the updated contents in the other Droidsafe views and in the editor when a sink method call
+  **[Figure 3]** shows the updated contents in the other Droidsafe views and in the editor when a sink method call
   ```
   Activity startActivityForResult (Intent, int)
   ```
@@ -74,3 +74,4 @@ indicates that there is an info flow in the app from the ```UNIQUE_IDENTIFIER```
 
   * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/close.gif) to exit search.
 
+Next section: [Inspect the Indicators](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-Indicators)
