@@ -42,17 +42,17 @@ indicates that there is an info flow in the app from the ```UNIQUE_IDENTIFIER```
 
   Clicking on an outline node representing a sink method call will cause the other Droidsafe views and the editor to be updated accordingly.
 
-  * The **Info Flow Details** view shows detailed info flow analysis results computed for this method.
+  * **Info Flow Details** view - shows the sources of the given category that can flow to the arguments and/or the receiver of this sink method call.
  
-  * The **Values** view shows the value analysis results computed for this method.
+  * **Values** view - shows the values computed for the arguments and the receiver of this sink method call.
 
-  * The **Points To Info** view shows the pointer analysis results computed for this method.
+  * **Points To Info** view - shows the points-to information on the arguments and the receiver of this sink method call.
 
-  * The **Editor** reveals and highlights the file location corresponding to this sink method call.
+  * **Editor** - reveals and highlights the file location corresponding to this sink method call.
 
   **[Figure 3]** shows the updated contents in the other Droidsafe views and in the editor when a sink method call
   ```
-  Activity startActivityForResult (Intent, int)
+  AbstractHttpClient execute (HttpUriRequest)
   ```
   in the info flow summary outline is selected.
 
@@ -64,11 +64,11 @@ indicates that there is an info flow in the app from the ```UNIQUE_IDENTIFIER```
 
     ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/search-dialog.png)
 
-  * Enter a search string ```forresult``` in the Search input box and then hit ```return```
+  * Enter a search string ```result``` in the Search input box and then press ```return```
 
-    The search status will show ```(1 of 12)```, meaning that two occurrences of ```forresult``` in the outline are found and the current search position is at the first occurrence.  The current occurrence is highlighted red, and the remaining occurrence is highlighted yellow.
+    The search status will show ```(1 of 12)```, meaning that two occurrences of ```result``` in the outline are found and the current search position is at the first occurrence.  The current occurrence is highlighted red, and the remaining occurrence is highlighted yellow.
 
-  * Hit ```return``` or click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/next.png) to navigate to the next occurrence
+  * press ```return``` or click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/next.png) to navigate to the next occurrence
 
   * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/prev.png) to navigate to the previous occurrence
 
