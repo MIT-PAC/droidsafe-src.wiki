@@ -17,3 +17,5 @@
     * DroidSafe currently requires Android API 19
 
   * `DROIDSAFE_SRC_HOME` - This environment variable should be set after you have cloned the Droidsafe repository. It should be set to the root directory of the local Droidsafe repository. See [Installing the Droidsafe Analyzer](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installing-Droidsafe) for further details.
+
+Next section: [Installing Droidsafe](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installing-Droidsafe)
