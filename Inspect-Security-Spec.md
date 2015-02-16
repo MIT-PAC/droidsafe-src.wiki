@@ -32,7 +32,7 @@
 
     * **API method calls**
 
-      For each **entry point** in the security spec, there is a set of security relevant Android **API method calls** that can be made from code reachable from the event handler. These **API method calls** are displayed at the second level under the corresponding **entry point**. For example, a second level node under the top level node above
+      For each **entry point** in the security spec, there is a set of security relevant Android **API method calls** that can be made from code reachable from the entry point. These **API method calls** are displayed at the second level under the corresponding **entry point**. For example, a second level node under the top level node above
 
       ```
       AbstractHttpClient execute (HttpUriRequest)
@@ -41,15 +41,19 @@
 
 * **The information flow indicator in the security spec outline**
 
-  When the image associated with a node is ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/red-android-with-info.png), it indicates that there is potentially tainted information flowing through this node.  
+  When the image associated with a node is ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/red-android-with-info.png), it indicates that there is potentially tainted information flowing through this node.  For example, the following entry point and a corresponding API method call both have information flowing through them.
+
+  * ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/red-android-with-info.png) PickContact onActivityResult (int, int, Intent)
+
+    * ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/red-android-with-info.png) AbstractHttpClient execute (HttpUriRequest)
 
 * **Select a node from the security spec outline**
 
   Clicking on an outline node representing an entry point or an API method call will cause the other Droidsafe views and the editor to be updated accordingly.
-  * The **Info Flow Details** view shows detailed info flow analysis results computed for this method. 
-  * The **Values** view shows the value analysis results computed for this method.
-  * The **Points To Info** view shows the pointer analysis results computed for this method.
-  * The **Editor** reveals and highlights the file location corresponding to this entry point or API method call.
+  * **Info Flow Details** view - shows detailed info flow analysis results computed for this entry point or API method call. 
+  * **Values** view - shows the value analysis results computed for this entry point or API method call.
+  * **Points To Info** view - shows the points-to analysis results computed for this entry point or API method call.
+  * **Editor** - reveals and highlights the file location corresponding to this entry point or API method call.
 
   **[Figure 2]** shows the updated contents in the other Droidsafe views and in the editor when an API method call
   ```
@@ -63,25 +67,25 @@
   ```
   PickContact$ResultDisplayer onClick (View)
   ```
-  Clicking on each of these nodes and examining the contents in the Values view, we can see that they represents ```onClick``` events on four different buttons: ```Pick an Address```, ```Pick a Phone```, ```Pick a Persion```, and ```Pick a Contact```.
-
-* **Sort the security spec outline**
-
-  * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Sort** > **Sort by Class Name**
-
-    This will sort the nodes at each level according to the declaring class name of the corresponding methods or method calls.
-
-* **Change the type of nodes to display at the top level of the security spec outline**
-
-  * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Top Level Node** > **API Methods (Output)**
-
-    This will re-organize the outline so that the API method calls (output events) will be placed at the top level and the entry points (input events) will be placed at the second level.
+  Clicking on each of these nodes and examining the contents in the Values view, we can see that they represents ```onClick``` events from four different buttons: ```Pick an Address```, ```Pick a Phone```, ```Pick a Person```, and ```Pick a Contact```.
 
 * **Change the verbosity of the node labels in the security spec outline**
 
   * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Method Label** > **Long Label**
 
     This will change the node labels in the security spec outline to the *long* version of the method signatures.
+
+* **Sort the security spec outline**
+
+  * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Sort** > **Sort by Class Name**
+
+    This will sort the nodes at each level according to the class names of the corresponding entry points or API method calls.
+
+* **Change the type of nodes to display at the top level of the security spec outline**
+
+  * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Top Level Node** > **API Methods (Output)**
+
+    This will re-organize the outline so that the API method calls (output events) will be placed at the top level and the entry points (input events) will be placed at the second level.
 
 * **Search the security spec outline**
 
@@ -91,11 +95,11 @@
 
     ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/search-dialog.png)
 
-  * Enter a search string ```onclick``` in the Search input box and then hit ```return```
+  * Enter a search string ```onclick``` in the Search input box and then press ```return```
 
-    A case-insensitive search will be performed on the security spec outline. When finished, the search status will show ```(1 of 4)```, meaning that four occurrences of ```onclick``` in the outline are found and the current search position is at the first occurrence.  The current occurrence is highlighted red, and the remaining occurrences are highlighted yellow.
+    A case-insensitive search will be performed on the security spec outline. When finished, the search status will show ```(1 of 8)```, meaning that eight occurrences of ```onclick``` in the outline are found and the current search position is at the first occurrence.  The current occurrence is highlighted red, and the remaining occurrences are highlighted yellow.
 
-  * Hit ```return``` or click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/next.png) to navigate to the next occurrence
+  * Press ```return``` or click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/next.png) to navigate to the next occurrence
 
   * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/prev.png) to navigate to the previous occurrence
 
