@@ -11,6 +11,6 @@
       * [Droidsafe Perspective](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Open-Droidsafe-Perspective)
       * [Select a Project](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Create-or-Select-Android-Project)
       * [Security Spec](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-Security-Spec)
-      * [Info Flow summary](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-Info-Flow-Summary)
+      * [Info Flow Summary](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-Info-Flow-Summary)
       * [Indicators](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-Indicators)
       * [Source Code](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-Source-Code)
