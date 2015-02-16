@@ -4,7 +4,7 @@ In Eclipse, open the **Droidsafe** perspective:
 
 * Click on **Window** > **Open Perspective** > **Other...** > **Droidsafe** 
 
-The **Droidsafe** perspective is designed for working with Android apps that have been analyzed by the Droidsafe static analyzer.  It consists of a Package Explorer, an editor area, an Java Outline, and some Droidsafe-specific views for displaying Droidsafe analysis results for the currently selected Android project.
+The **Droidsafe** perspective is designed for working with Android apps that have been analyzed by the Droidsafe static analyzer.  It consists of a Package Explorer, an editor area, a Java Outline, and some Droidsafe-specific views for displaying Droidsafe analysis results for the currently selected Android project.
 
   ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/droidsafe-perspective.png)
   **[Figure 1]**
@@ -21,3 +21,4 @@ To the right of the left window pane, there are three window panes on the top fo
   * Values - displaying the resolved program values for the selected method
   * Points To Info - displaying the points-to analysis results for the selected method
 
+At the bottom, there are an editor area for displaying the source code and a Java outline for the Java source being displayed.
