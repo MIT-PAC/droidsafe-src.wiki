@@ -40,3 +40,5 @@ We will use this app as an example to walk through the steps of the running the 
     ```
 
   The Droidsafe analyzer places the analysis results in an output directory named ```droidsafe-gen``` directly under the app's root directory.  These analysis results will be presented by the Droidsafe Eclipse plugin to the human analyst.  In the section [Running the Droidsafe Eclipse Plugin](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Running-Droidsafe-Eclipse-Plugin) we will show how to use the Droidsafe Eclipse Plugin to view the Droidsafe analysis result.
+
+Next section: [Running the Droidsafe Analyzer on an Android App with APK](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Running-Droidsafe-on-an-Android-APK)
