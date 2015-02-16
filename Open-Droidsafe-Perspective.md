@@ -22,3 +22,5 @@ To the right of the left window pane, there are three window panes on the top fo
   * Points To Info - displaying the points-to analysis results for the selected method
 
 At the bottom, there are an editor area for displaying the source code and a Java outline for the Java source being displayed.
+
+Next section: [Create or Select an Android Project](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Create-or-Select-Android-Project)
