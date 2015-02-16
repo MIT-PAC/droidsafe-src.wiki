@@ -7,9 +7,9 @@
     You can move the window around by clicking on the tab and dragging it into another panel.
 
   ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/PickContacts-spec.png)
-  **[Figure 1]**
+  **[Figure 2]**
 
-  In **[Figure 1]**, the left window pane displays the security specification for the app PickContacts. 
+  In **[Figure 2]**, the left window pane displays the security specification for the app PickContacts. 
 
 * **Expand or collapse the security spec outline**
 
@@ -51,7 +51,7 @@
   * The **Points To Info** view shows the pointer analysis results computed for this method.
   * The **Editor** reveals and highlights the file location corresponding to this entry point or API method call.
 
-  **[Figure 1]** shows the updated contents in the other Droidsafe views and in the editor when an API method call
+  **[Figure 2]** shows the updated contents in the other Droidsafe views and in the editor when an API method call
   ```
   AbstractHttpClient execute (HttpUriRequest)
   ```
@@ -101,3 +101,4 @@
 
   * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/close.gif) to exit search.
 
+Next section: [Inspect the Info Flow summary](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-Info-Flow-Summary)
