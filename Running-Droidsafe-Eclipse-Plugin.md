@@ -7,7 +7,7 @@ In this section, we will show how to run the Droidsafe Eclipse Plugin to navigat
   ```
 as our walkthrough example.  If you have not yet run the Droidsafe analyzer on this app, please do so by following the instructions in the section [Running the Droidsafe Analyzer on an Android App with Source](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Running-Droidsafe-on-an-Android-Source).
 
-Next sections:
+Contents:
 
 1. [Open the Droidsafe Perspective](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Open-Droidsafe-Perspective)
 2. [Create or Select an Android Project](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Create-or-Select-Android-Project)
