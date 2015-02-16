@@ -14,3 +14,5 @@
   ```
 
   If ant succeeds, you should have a new eclipse plugin installed in the **plugins** directory of your eclipse installation.
+
+Next section: [Using Droidsafe](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Using-Droidsafe)
