@@ -12,7 +12,7 @@
   * sensitive_sources.json - sensitive information sources
   * user_call_graph.json - a forest with a call tree rooted at each user entry point.
 
-  All the indicators share the same tab (to the right of the **Info Flow Summary** tab) in the left window pane. By default, the first indicator file found in the Droidsafe output directory will be loaded and displayed in the Indicator view. The user can switch to another indicator when desired.
+  All the indicators share the same tab (to the right of the **Info Flow Summary** tab) in the left window pane. By default, the first indicator file found in the Droidsafe output directory will be loaded and displayed in the Indicator view. For our example, this indicator file is ```catch_blocks.json```.  The user can switch to another indicator when desired.
 
   To open the current indicator view, 
 
@@ -20,12 +20,12 @@
 
 * **Switch the indicator view**
 
-  * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Switch Indicator** > **sensitive_sources.json**
+  * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Switch Indicator** > **user_call_graph.json**
 
   ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/PickContacts-indicator.png)
   **[Figure 4]**
 
-  In **[Figure 4]**, the left window pane displays the **Sensitive Sources** indicator outline for the app PickContacts. 
+  In **[Figure 4]**, the left window pane displays the **Call Graphs from Entry Points** indicator outline for the app PickContacts. 
 
 * **Expand or collapse the indicator outline**
 
@@ -37,7 +37,7 @@
 
 * **Nodes in the indicator outline**
 
-  Each node in the indicator outline denotes a JSON object.
+  All the indicator tools use the JSON format to encode the analysis results. Consequently, each node in the indicator outline is a JSON object that represents some underlying data.  In the **Call Graphs from Entry Points** indicator outline, the top level nodes are JSON objects that represent the entry points of the given Android app.  
 
 * **Select a method node from the indicator outline**
 
