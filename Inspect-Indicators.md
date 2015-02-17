@@ -1,0 +1,76 @@
+#### Inspect the Indicators
+
+* **Open the indicator view**
+
+  The Droidsafe analyzer includes a set of indicator tools that analyze various areas of the code that should be examined. Each indicator tool generates a JSON file that represents the analysis results and stores it in the Droidsafe output directory. These JSON files are:
+
+  * catch_blocks.json - descriptions of what occurs in each catch block in the application code
+  * icc_entry_points.json - entry points for intercomponent communication
+  * iccmap.json - resolved interprocess communication map from sources to destinations
+  * ipc_calls_unresolved.json - unresolved interprocess communication calls
+  * ipc_entry_points.json - entry points for interprocess commnunication
+  * sensitive_sources.json - sensitive information sources
+  * user_call_graph.json - a forest with a call tree rooted at each user entry point.
+
+  All the indicators share the same tab (right of the **Info Flow Summary** tab) in the left window pane. By default, the first indicator file found in the Droidsafe output directory will be loaded and displayed in the Indicator view. The user can switch to another indicator when desired.
+
+  To open the current indicator view, 
+
+  * Click on the tab **Catch Blocks** in the left window pane to open the catch blocks indicator view
+
+* **Switch the indicator view**
+
+  * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Switch Indicator** > **sensitive_sources.json**
+
+    This will sort the nodes at each level according to the declaring class name of the corresponding methods or method calls.
+  ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/PickContacts-indicator.png)
+  **[Figure 4]**
+
+  In **[Figure 4]**, the left window pane displays the  for the app PickContacts. 
+
+* **Expand or collapse the indicator outline**
+
+  Click on the following icons in the toolbar to expand or collapse the indicator outline:
+
+  * ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/expandall.png) - expanding the outline to show all the levels
+
+  * ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/collapseall.png) - collapsing the outline to show only the top level
+
+* **Nodes in the indicator outline**
+
+  Each node in the indicator outline denotes a JSON object.
+
+* **Select a method node from the indicator outline**
+
+  Clicking on an outline node representing a method or method call will cause the other Droidsafe views and the editor to be updated accordingly.
+
+  * **Info Flow Details** view - shows detailed info flow analysis results computed for this entry point or API method call. 
+  * **Values** view - shows the value analysis results computed for this entry point or API method call.
+  * **Points To Info** view - shows the points-to analysis results computed for this entry point or API method call.
+  * **Editor** - reveals and highlights the file location corresponding to this entry point or API method call.
+
+  **[Figure 4]** shows the updated contents in the other Droidsafe views and in the editor when a sink method call
+  ```
+  Activity startActivityForResult (Intent, int)
+  ```
+  in the info flow summary outline is selected.
+
+* **Search the indicator outline**
+
+  * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/search.png) in the toolbar
+
+    A search dialog will appear on the top of the info indicator outline, allowing you to enter search strings and to navigate among the search results.
+
+    ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/search-dialog.png)
+
+  * Enter a search string ```forresult``` in the Search input box and then press ```return```
+
+    The search status will show ```(1 of 12)```, meaning that two occurrences of ```forresult``` in the outline are found and the current search position is at the first occurrence.  The current occurrence is highlighted red, and the remaining occurrence is highlighted yellow.
+
+  * Press ```return``` or click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/next.png) to navigate to the next occurrence
+
+  * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/prev.png) to navigate to the previous occurrence
+
+  * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/close.gif) to exit search.
+
+Next section: [Inspect the Source Code](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-Source-Code)
