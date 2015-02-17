@@ -12,7 +12,7 @@
   * sensitive_sources.json - sensitive information sources
   * user_call_graph.json - a forest with a call tree rooted at each user entry point.
 
-  All the indicators share the same tab (right of the **Info Flow Summary** tab) in the left window pane. By default, the first indicator file found in the Droidsafe output directory will be loaded and displayed in the Indicator view. The user can switch to another indicator when desired.
+  All the indicators share the same tab (to the right of the **Info Flow Summary** tab) in the left window pane. By default, the first indicator file found in the Droidsafe output directory will be loaded and displayed in the Indicator view. The user can switch to another indicator when desired.
 
   To open the current indicator view, 
 
@@ -22,11 +22,10 @@
 
   * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Switch Indicator** > **sensitive_sources.json**
 
-    This will sort the nodes at each level according to the declaring class name of the corresponding methods or method calls.
   ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/PickContacts-indicator.png)
   **[Figure 4]**
 
-  In **[Figure 4]**, the left window pane displays the  for the app PickContacts. 
+  In **[Figure 4]**, the left window pane displays the **Sensitive Sources** indicator outline for the app PickContacts. 
 
 * **Expand or collapse the indicator outline**
 
@@ -49,7 +48,7 @@
   * **Points To Info** view - shows the points-to analysis results computed for this entry point or API method call.
   * **Editor** - reveals and highlights the file location corresponding to this entry point or API method call.
 
-  **[Figure 4]** shows the updated contents in the other Droidsafe views and in the editor when a sink method call
+  **[Figure 4]** shows the updated contents in the other Droidsafe views and in the editor when a node representing the method call
   ```
   Activity startActivityForResult (Intent, int)
   ```
