@@ -66,7 +66,7 @@ indicates that there is an info flow in the app from the ```UNIQUE_IDENTIFIER```
 
   * Enter a search string ```result``` in the Search input box and then press ```return```
 
-    The search status will show ```(1 of 12)```, meaning that two occurrences of ```result``` in the outline are found and the current search position is at the first occurrence.  The current occurrence is highlighted red, and the remaining occurrence is highlighted yellow.
+    The search status will show ```(1 of 12)```, meaning that twelve occurrences of ```result``` in the outline are found and the current search position is at the first occurrence.  The current occurrence is highlighted red, and the remaining occurrence is highlighted yellow.
 
   * press ```return``` or click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/next.png) to navigate to the next occurrence
 
