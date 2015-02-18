@@ -37,22 +37,51 @@
 
 * **Nodes in the indicator outline**
 
-  All the indicator tools use the JSON format to encode the analysis results. Consequently, each node in the indicator outline is a JSON object that represents some underlying data.  In the **Call Graphs from Entry Points** indicator outline, the top level nodes are JSON objects that represent the entry points of the given Android app.  
+  All the indicator tools use the JSON format to encode analysis results. Consequently, each node in the indicator outline is a JSON object that represents some underlying data.  In the **Call Graphs from Entry Points** indicator outline, the top level nodes are JSON objects that represent the entry points of the given Android app. The nodes in the subsequent levels represent method calls reachable from the corresponding parent method. The label of a method node is usually the method signature. When hovering over a node in the indicator outline, you will see a listing of the attribute values for the JSON object.  For example, hovering over the following node representing a method call
+
+  ```
+  AbstractHttpClient: HttpResponse execute(HttpUriRequest)
+  ```
+the following text will appear:
+
+  ```
+  { "type" : "syscall",
+    "link" : "as_call",
+    "signature" : "<org.apache.http.impl.client.AbstractHttpClient: org.apache.http.HttpResponse execute(org.apache.http.client.methods.HttpUriRequest)>",
+    "syscalls" : 1,
+    "calls" : 1,
+    "score" : 6 }
+  ```
 
 * **Select a method node from the indicator outline**
 
   Clicking on an outline node representing a method or method call will cause the other Droidsafe views and the editor to be updated accordingly.
 
-  * **Info Flow Details** view - shows detailed info flow analysis results computed for this entry point or API method call. 
-  * **Values** view - shows the value analysis results computed for this entry point or API method call.
-  * **Points To Info** view - shows the points-to analysis results computed for this entry point or API method call.
-  * **Editor** - reveals and highlights the file location corresponding to this entry point or API method call.
+  * **Info Flow Details** view - shows detailed info flow analysis results computed for this method or method call. 
+  * **Values** view - shows the value analysis results computed for this method or method call.
+  * **Points To Info** view - shows the points-to analysis results computed for this method or method call.
+  * **Editor** - reveals and highlights the file location corresponding to this method or method call.
 
   **[Figure 4]** shows the updated contents in the other Droidsafe views and in the editor when a node representing the method call
   ```
-  Activity startActivityForResult (Intent, int)
+  AbstractHttpClient: HttpResponse execute(HttpUriRequest)
   ```
-  in the info flow summary outline is selected.
+  in the **Call Graphs from Entry Points** indicator outline is selected.
+
+* **Change the verbosity of the node labels in the indicator outline**
+
+  The node labels in the indicator outline can be changed to use the *long* version of the method signatures and to show values of some selected attributes.
+
+  * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Label** > **Use Long Label**
+
+    This will change the method node labels in the indicator outline to the *long* version of the method signatures.
+
+  * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Label** > **Show score**
+
+    This will add the value of the ```score``` attribute, e.g. ```(score=6)```,
+ to each node label.
+
+* **Sort the indicator outline**
 
 * **Search the indicator outline**
 
@@ -62,9 +91,9 @@
 
     ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/search-dialog.png)
 
-  * Enter a search string ```forresult``` in the Search input box and then press ```return```
+  * Enter a search string ```execute``` in the Search input box and then press ```return```
 
-    The search status will show ```(1 of 12)```, meaning that two occurrences of ```forresult``` in the outline are found and the current search position is at the first occurrence.  The current occurrence is highlighted red, and the remaining occurrence is highlighted yellow.
+    The search status will show ```(1 of 6)```, meaning that six occurrences of ```execute``` in the outline are found and the current search position is at the first occurrence.  The current occurrence is highlighted red, and the remaining occurrence is highlighted yellow.
 
   * Press ```return``` or click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/next.png) to navigate to the next occurrence
 
