@@ -2,7 +2,7 @@
 
 * **Open the indicator view**
 
-  The Droidsafe analyzer includes a set of indicator tools that analyze various areas of the code that should be examined. Each indicator tool generates a JSON file that represents the analysis results and stores it in the Droidsafe output directory. These JSON files are:
+  The Droidsafe analyzer includes a set of indicator tools that analyze various areas of the code that should be examined. Each indicator tool generates a JSON file that represents the analysis result and stores the file in the Droidsafe output directory. These JSON files are:
 
   * catch_blocks.json - descriptions of what occurs in each catch block in the application code
   * icc_entry_points.json - entry points for intercomponent communication
@@ -12,20 +12,22 @@
   * sensitive_sources.json - sensitive information sources
   * user_call_graph.json - a forest with a call tree rooted at each user entry point.
 
-  All the indicators share the same tab (to the right of the **Info Flow Summary** tab) in the left window pane. By default, the first indicator file found in the Droidsafe output directory will be loaded and displayed in the Indicator view. For our example, this indicator file is ```catch_blocks.json```.  The user can switch to another indicator when desired.
+  All the indicators share the same tab (to the right of the **Info Flow Summary** tab) in the left window pane. When an Android project is loaded, the first indicator file found in the Droidsafe output directory will be loaded and displayed in the Indicator view. For our example, this indicator file is ```catch_blocks.json```.  The user can switch to other indicators when desired.
 
-  To open the current indicator view, 
+  To open the current indicator view for the example, 
 
   * Click on the tab **Catch Blocks** in the left window pane to open the catch blocks indicator view
 
 * **Switch the indicator view**
+
+  To switch to the "Call Graphs from Entry Points" indicator view,
 
   * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Switch Indicator** > **user_call_graph.json**
 
   ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/PickContacts-indicator.png)
   **[Figure 4]**
 
-  In **[Figure 4]**, the left window pane displays the **Call Graphs from Entry Points** indicator outline for the app PickContacts. 
+  In **[Figure 4]**, the left window pane displays the **Call Graphs from Entry Points** indicator outline for the app ```PickContacts```. 
 
 * **Expand or collapse the indicator outline**
 
