@@ -1,6 +1,6 @@
 ***
 
-#### Open the indicator view
+#### 1. Open the indicator view
 
 The Droidsafe analyzer includes a set of indicator tools that analyze various areas of the code that should be examined. Each indicator tool generates a JSON file that represents the analysis result and stores the file in the Droidsafe output directory. These JSON files are:
 
@@ -20,7 +20,7 @@ To open the current indicator view for the example,
 
 ***
 
-#### Switch the indicator view
+#### 2. Switch the indicator view
 
 To switch to the "Call Graphs from Entry Points" indicator view,
 
@@ -33,7 +33,7 @@ In [**Figure 4**](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images
 
 ***
 
-#### Expand or collapse the indicator outline
+#### 3. Expand or collapse the indicator outline
 
 Click on the following icons in the toolbar to expand or collapse the indicator outline:
 
@@ -43,7 +43,7 @@ Click on the following icons in the toolbar to expand or collapse the indicator 
 
 ***
 
-#### Nodes in the indicator outline
+#### 4. Nodes in the indicator outline
 
 All the indicator tools use JSON format to encode analysis results. Consequently, each node in the indicator outline is a JSON object that represents some analysis data.  In the **Call Graphs from Entry Points** indicator outline, the top level nodes are JSON objects that represent the entry points of the given Android app. The nodes in the subsequent levels represent method calls reachable from the corresponding parent method. The label of a method node is usually the method signature. When hovering over a node in the indicator outline, you will see a listing of the attribute values for the JSON object.  For example, hovering over the following node representing a method call
 
@@ -63,7 +63,7 @@ the following text will appear:
 
 ***
 
-#### Select a method node from the indicator outline
+#### 5. Select a method node from the indicator outline
 
 Clicking on an outline node representing a method or method call will cause the other Droidsafe views and the editor to be updated accordingly.
 
@@ -81,7 +81,7 @@ Clicking on an outline node representing a method or method call will cause the 
 
 ***
 
-#### Change the verbosity of the node labels in the indicator outline
+#### 6. Change the node labels in the indicator outline
 
   The node labels in the indicator outline can be changed to use the *long* version of the method signatures and to show values of some selected attributes.
 
@@ -96,7 +96,7 @@ Clicking on an outline node representing a method or method call will cause the 
 
 ***
 
-#### Sort the indicator outline
+#### 7. Sort the indicator outline
 
 * Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Sort by** > **score**
 
@@ -104,23 +104,23 @@ Clicking on an outline node representing a method or method call will cause the 
 
 ***
 
-#### Search the indicator outline
+#### 8. Search the indicator outline
 
-* Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/search.png) in the toolbar
+1. Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/search.png) in the toolbar
 
     A search dialog will appear on the top of the info indicator outline, allowing you to enter search strings and to navigate among the search results.
 
     ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/search-dialog.png)
 
-* Enter a search string ```execute``` in the Search input box and then press ```return```
+2. Enter a search string ```execute``` in the Search input box and then press ```return```
 
-    The search status will show ```(1 of 6)```, meaning that six occurrences of ```execute``` in the outline are found and the current search position is at the first occurrence.  The current occurrence is highlighted red, and the remaining occurrence is highlighted yellow.
+   The search status will show ```(1 of 6)```, meaning that six occurrences of ```execute``` in the outline are found and the current search position is at the first occurrence.  The current occurrence is highlighted red, and the remaining occurrence is highlighted yellow.
 
-* Press ```return``` or click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/next.png) to navigate to the next occurrence
+3. Press ```return``` or click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/next.png) to navigate to the next occurrence
 
-* Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/prev.png) to navigate to the previous occurrence
+4. Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/prev.png) to navigate to the previous occurrence
 
-* Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/close.gif) to exit search.
+5. Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/close.gif) to exit search.
 
 ***
 
