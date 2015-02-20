@@ -16,7 +16,7 @@ All the indicators share the same tab (to the right of the **Info Flow Summary**
 
 To open the current indicator view for the example, 
 
-* Click on the tab **Catch Blocks** in the left window pane to open the catch blocks indicator view
+1. Click on the tab **Catch Blocks** in the left window pane to open the catch blocks indicator view
 
 ***
 
@@ -24,7 +24,7 @@ To open the current indicator view for the example,
 
 To switch to the "Call Graphs from Entry Points" indicator view,
 
-* Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Switch Indicator** > **user_call_graph.json**
+1. Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Switch Indicator** > **user_call_graph.json**
 
 ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/PickContacts-indicator.png)
 [**Figure 4**](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/PickContacts-indicator.png)
@@ -85,11 +85,11 @@ Clicking on an outline node representing a method or method call will cause the 
 
   The node labels in the indicator outline can be changed to use the *long* version of the method signatures and to show values of some selected attributes.
 
-* Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Label** > **Use Long Label**
+1. Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Label** > **Use Long Label**
 
     This will change the method node labels in the indicator outline to the *long* version of the method signatures.
 
-* Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Label** > **Show score**
+2. Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Label** > **Show score**
 
     This will add the value of the ```score``` attribute, e.g. ```(score=6)```,
  to each node label.
@@ -98,7 +98,7 @@ Clicking on an outline node representing a method or method call will cause the 
 
 #### 7. Sort the indicator outline
 
-* Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Sort by** > **score**
+1. Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Sort by** > **score**
 
     This will sort the nodes at each level in descending order of the ```score``` attribute values.
 
