@@ -1,4 +1,4 @@
-## Table of Contents
+# Table of Contents
 
 * [Overview](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Home)
 * [Getting Started](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Getting-Started)
