@@ -1,12 +1,10 @@
-## Running the Droidsafe Analyzer on an Android App with Source
-
 There is a simple Android App with source in the Droidsafe repository:
   ```
   $DROIDSAFE_SRC_HOME/android-apps/examples/PickContacts
   ```
 We will use this app as an example to walk through the steps of the running the Droidsafe analyzer on an app with source.
 
-* Preparing the Android App with Source
+1. Preparing the Android app with source
 
   * Directory Structure - The root directory of the app should contain at least the following:
 
@@ -33,12 +31,19 @@ We will use this app as an example to walk through the steps of the running the 
       ```
       so that ```NAME``` is set to the name of the Android app.
 
-* Running the Droidsafe static analyzer on the Android App with Source using a make command:
+2. Running the Droidsafe static analyzer on the Android app with source using a make command:
 
     ```
     make specdump
     ```
 
-  The Droidsafe analyzer places the analysis results in an output directory named ```droidsafe-gen``` directly under the app's root directory.  These analysis results will be presented by the Droidsafe Eclipse plugin to the human analyst.  In the section [Running the Droidsafe Eclipse Plugin](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Running-Droidsafe-Eclipse-Plugin) we will show how to use the Droidsafe Eclipse Plugin to view the Droidsafe analysis result.
+  The Droidsafe analyzer places the analysis results in an output directory named ```droidsafe-gen``` directly under the app's root directory.
+These analysis results will be presented by the Droidsafe Eclipse plugin to the human analyst.  In the section 
+[Running the Droidsafe Eclipse Plugin](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Running-the-Droidsafe-Eclipse-Plugin) 
+we will show how to use the Droidsafe Eclipse Plugin to view the Droidsafe analysis result.
 
-Next section: [Running the Droidsafe Analyzer on an Android App with APK](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Running-Droidsafe-on-an-Android-APK)
+***
+
+Previous section: [Installing the Droidsafe Eclipse Plugin](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installing-the-Droidsafe-Eclipse-Pluginr)
+
+Next section: [Running the Droidsafe Analyzer on an Android APK](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Running-the-Droidsafe-Analyzer-on-an-Android-APK)

@@ -1,5 +1,3 @@
-## Open the Droidsafe Perspective
-
 In Eclipse, open the **Droidsafe** perspective:
 
 * Click on **Window** > **Open Perspective** > **Other...** > **Droidsafe** 
@@ -23,4 +21,8 @@ To the right of the left window pane, there are three window panes on the top fo
 
 At the bottom, there are an editor area for displaying the source code and a Java outline for the Java source being displayed.
 
-Next section: [Create or Select an Android Project](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Create-or-Select-Android-Project)
+***
+
+Previous section: [Running the Droidsafe Analyzer on an Android APK](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Running-the-Droidsafe-Analyzer-on-an-Android-APK)
+
+Next section: [Create or Select an Android Project](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Create-or-Select-an-Android-Project)

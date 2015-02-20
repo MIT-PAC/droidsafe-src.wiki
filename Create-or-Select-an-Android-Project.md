@@ -1,5 +1,3 @@
-## Create or Select an Android Project
-
 We will first create an Android project for the example app ```PickContacts```:
 
 * Click on **File** > **New** > **Project** > **Other** > **Android** > **Android Project from Existing Code**. 
@@ -12,4 +10,8 @@ Creating an Android project will cause this new project to be selected.  When a 
   * Info Flow Summary - displaying the high level info flows for the selected Android project
   * Indicator - displaying analysis results from various tools that indicate other areas of the selected Andorid project which should be examined
 
-Next section: [Inspect the Security Spec](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-Security-Spec)
+***
+
+Previous section: [Open the Droidsafe Perspective](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Open-the-Droidsafe-Perspective)
+
+Next section: [Inspect the Security Specification](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Security-Specification)
