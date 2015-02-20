@@ -15,6 +15,6 @@
 
 ***
 
-Previous section: [Installing the Droidsafe Analyzer](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installing-the-Droidsafe-static-Analyzer)
+Previous section: [Installing the Droidsafe Analyzer](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installing-the-Droidsafe-Analyzer)
 
 Next section: [Using Droidsafe to Analyze an Android Application](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Using-Droidsafe-to-Analyze-an-Android-Application)
