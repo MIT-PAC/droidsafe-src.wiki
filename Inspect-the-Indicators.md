@@ -83,7 +83,7 @@ Clicking on an outline node representing a method or method call will cause the 
 
 #### 6. Change the node labels in the indicator outline
 
-  The node labels in the indicator outline can be changed to use the *long* version of the method signatures and to show values of some selected attributes.
+The node labels in the indicator outline can be changed to use the *long* version of the method signatures and to show values of some selected attributes.
 
 1. Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Label** > **Use Long Label**
 
@@ -96,7 +96,198 @@ Clicking on an outline node representing a method or method call will cause the 
 
 ***
 
-#### 7. Sort the indicator outline
+#### 7. Change the node visibility according to the node type
+
+The node visibility in the indicator outline can be changed via the node type visibility control:
+
+1. Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Label** > **Visibility**
+
+   The visibility menu contains two types : ```call-chain``` and ```syscall```, and both types are checked.
+
+   ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/visibility.png)
+
+   It means that the nodes of both types ```call-chain``` and ```syscall``` are currently visible.
+
+2. Click on ***call-chain*** in the visibility menu
+
+   This will uncheck the ```call-chain``` item, and remove all nodes of type ```call-chain``` from the indicator display.
+
+3. Click on ***call-chain*** in the visibility menu again
+
+   This will check the ```call-chain``` item, and make all nodes of type ```call-chain``` visible again.
+
+***
+
+#### 8. Change the node visibility using filters
+
+**Filters** provide finer control on which nodes in the indicator outline should be displayed. 
+
+Each **filter** has the following components:
+
+* (optional) **name** - the name of the filter.
+
+* **command** - controls how to use the predicate value to filter the indicator outline
+
+  * **exclude** - exclude a node and its descendants if it satisfies the predicate
+
+  * **include** - include a node if its parent is already included and it satisfies the predicate
+
+  * **show** - include the node if it satisfies the predicate or if one of its descendant satisfies the predicate
+
+* **predicate** - a restricted form of a boolean expression on attribute values of a JSON object 
+
+  Each predicate is a conjunction or a disjunction of a set of boolean clauses.
+
+  ```
+  <boolean clause> and <boolean clause> and ...
+  <boolean clause> or <boolean clause> or ...
+  ```
+
+  Each boolean clause is of form
+  
+  ```<attribute> <comparison operator> <value>```
+
+  For example:
+
+  ```
+  exclude (type = syscall and signature = <java.lang.Object: void finalize()>)
+  include (score >= 5)
+  show (type = syscall)
+  ```
+
+1. **Create filters from the indicator outline's context menu**
+
+  We will show how to create the three filters above from the context menu of selected indicator outline nodes.
+
+  * **Create a filter ```exclude (type = syscall and signature = <java.lang.Object: void finalize()>)```**
+
+    1. Right click on a node with label ```Object: void finalize()``` to bring up a context menu
+
+       Click on **Create Filter**
+
+    2. Click on the *attribute name* box (containing **calls**) in the second boolean clause.
+
+       This will bring up a menu of attribute names for the selected JSON object.
+
+       ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/new-filter-1.png)
+
+       Select **signature** from the attribute menu.
+
+       The *value* box in the boolean clause will contain ```<java.lang.Object: void finalize()>```
+       which is the signature value for the selected JSON object
+ 
+       ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/new-filter-2.png)
+
+    3. Click on **Finish**
+
+       All the nodes satisfying the predicate, including the selected node, will be excluded from the indicator display.
+
+  * **Create a filter ```include (score >= 5)```**
+
+    1. Right click on any node in the indicator to bring up a context menu
+
+       Click on **Create Filter**
+
+    2. Click on the second radio button ```include (if true for node and all parents)``` of the first radio button group to choose the *include* command
+
+    3. Click on the *remove* button ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/remove-button.png) 
+       at the end of the first boolean clause.
+
+       This will remove the clause ```type = ...```
+
+    4. Click on the *attribute name* box (containing **calls**) in the remaining boolean clause.
+
+       Select **score** from the attribute menu.
+
+    5. Click on the *comparison operator* box (containing **=**)
+
+       This will bring up a menu of comparison operators.
+
+       Select **>=** from the comparison menu.
+ 
+    6. Click on the *value* box and change the value to 5.
+
+    7. Click on **Finish**
+
+       Only the nodes satisfying the predicate ```(score >= 5)``` will be included in the indicator display.  All others will be filtered out.
+
+  * **Create a filter ```show (type = syscall)```**
+ 
+    1. Right click on a node of type ```syscall``` in the indicator to bring up a context menu
+
+       Click on **Create Filter**
+
+    2. Click on the third radio button ```include (if true for any children)``` of the first radio button group to choose the *show* command
+
+    3. Click on the *remove* button ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/remove-button.png) 
+       at the end of the second boolean clause.
+
+       This will remove the clause ```calls = ...```
+
+    4. Click on **Finish**
+
+       All the nodes satisfying the predicate ```(type = syscall)``` and their ancestor nodes will be included in the indicator display.  
+       All others will be filtered out.
+
+
+2. **View or Edit filters from the indicator outline's top-level menu**
+
+   After some filters have been created, we can view the current list of filters and edit, enable, disable, or delete any selected 
+   filter on the list.
+
+   * **View the filters**
+
+     1. Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Filters...**
+
+        This will display the current list of filters as shown below:
+
+        ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/filters.png)
+
+   * **Edit a filter**
+
+     1. Click on the second filter ```include (score >= 5)``` on the list to select it. Then click on the **Edit** button.  
+        A new window will pop up, allowing you to edit the filter.
+
+        ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/edit-filter.png)
+
+     2. Change the content of the *value* box from 5 to 6.
+
+     3. Click on the *add* button ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/add-button.png) 
+        at the end of the single boolean clause.
+
+        This will add a new empty boolean clause to be entered.
+
+     4. Click on the *attribute name* box  in the new boolean clause.
+
+        Select **type** from the attribute menu.
+ 
+     5. Click on the *value* box and enter **syscall**
+
+     6. Click on **Finish**
+
+        The filter spec for the edited filter will be changed to ```include (score >= 6) and (type = syscall)```
+
+   * **Disable a filter**
+
+     1. Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/checked.gif) , the 
+        the *Enabled* checkbox, for the first filter ```exclude (type = syscall and signature=<java.lang.Object: void finalize()>)``` to uncheck it.
+ 
+        This will disable the first filter.
+
+
+   * **Delete a filter**
+
+     1. Click on the third filter ```show (type = syscall)``` on the list to select it. Then click on the **Delete** button.  
+
+        This will remove the third filter from the list of filters.
+
+     2. Click on **Finish** to complete the changes and exit.
+
+        The indicator outline will be updated after the new filters have been applied to the the nodes.
+
+***
+
+#### 9. Sort the indicator outline
 
 1. Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Sort by** > **score**
 
@@ -104,7 +295,7 @@ Clicking on an outline node representing a method or method call will cause the 
 
 ***
 
-#### 8. Search the indicator outline
+#### 10. Search the indicator outline
 
 1. Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/search.png) in the toolbar
 
