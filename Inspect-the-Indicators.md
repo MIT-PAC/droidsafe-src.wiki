@@ -159,7 +159,10 @@ Each **filter** has the following components:
 
   We will show how to create the three filters above from the context menu of selected indicator outline nodes.
 
-  * **Create a filter ```exclude (type = syscall and signature = <java.lang.Object: void finalize()>)```**
+  * **Create a filter**
+    ```
+    exclude (type = syscall and signature = <java.lang.Object: void finalize()>)
+    ```
 
     1. Right click on a node with label ```Object: void finalize()``` to bring up a context menu
 
@@ -182,7 +185,10 @@ Each **filter** has the following components:
 
        All the nodes satisfying the predicate, including the selected node, will be excluded from the indicator display.
 
-  * **Create a filter ```include (score >= 5)```**
+  * **Create a filter**
+    ```
+    include (score >= 5)
+    ```
 
     1. Right click on any node in the indicator to bring up a context menu
 
@@ -211,13 +217,16 @@ Each **filter** has the following components:
 
        Only the nodes satisfying the predicate ```(score >= 5)``` will be included in the indicator display.  All others will be filtered out.
 
-  * **Create a filter ```show (type = syscall)```**
+  * **Create a filter**
+    ```
+    show (type = syscall)
+    ```
  
-    1. Right click on a node of type ```syscall``` in the indicator to bring up a context menu
+    1. Right click on a node of type **syscall** in the indicator to bring up a context menu
 
        Click on **Create Filter**
 
-    2. Click on the third radio button ```include (if true for any children)``` of the first radio button group to choose the *show* command
+    2. Click on the third radio button **include (if true for any children)** of the first radio button group to choose the *show* command
 
     3. Click on the *remove* button ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/remove-button.png) 
        at the end of the second boolean clause.
@@ -245,7 +254,12 @@ Each **filter** has the following components:
 
    * **Edit a filter**
 
-     1. Click on the second filter ```include (score >= 5)``` on the list to select it. Then click on the **Edit** button.  
+     1. Click on the second filter
+        ```
+        include (score >= 5)
+        ```
+        on the list to select it. Then click on the **Edit** button.  
+
         A new window will pop up, allowing you to edit the filter.
 
         ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/edit-filter.png)
@@ -265,19 +279,30 @@ Each **filter** has the following components:
 
      6. Click on **Finish**
 
-        The filter spec for the edited filter will be changed to ```include (score >= 6) and (type = syscall)```
+        The filter spec for the edited filter will be changed to
+        ```
+        include (score >= 6) and (type = syscall)
+        ```
 
    * **Disable a filter**
 
      1. Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/checked.gif) , the 
-        the *Enabled* checkbox, for the first filter ```exclude (type = syscall and signature=<java.lang.Object: void finalize()>)``` to uncheck it.
+        the *Enabled* checkbox, for the first filter
+        ```
+        exclude (type = syscall and signature=<java.lang.Object: void finalize()>)
+        ```
+        to uncheck it.
  
         This will disable the first filter.
 
 
    * **Delete a filter**
 
-     1. Click on the third filter ```show (type = syscall)``` on the list to select it. Then click on the **Delete** button.  
+     1. Click on the third filter
+        ```
+        show (type = syscall)
+        ```
+        on the list to select it. Then click on the **Delete** button.  
 
         This will remove the third filter from the list of filters.
 
