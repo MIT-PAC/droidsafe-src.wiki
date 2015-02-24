@@ -1,3 +1,16 @@
+##### Contents
+
+1. [Open the indicator view](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#1-open-the-indicator-view)
+2. [Switch the indicator view](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#2-switch-the-indicator-view)
+3. [Expand or collapse the indicator outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#3-expand-or-collapse-the-indicator-outline)
+4. [Nodes in the indicator outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#4-nodes-in-the-indicator-outline)
+5. [Select a method node from the indicator outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#5-select-a-method-node-from-the-indicator-outline)
+6. [Change the node labels in the indicator outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#6-change-the-node-labels-in-the-indicator-outline)
+7. [Change the node visibility according to the node type](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#7-change-the-node-visibility-according-to-the-node-type)
+8. [Change the node visibility using filters](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#8-change-the-node-visibility-using-filters)
+9. [Sort the indicator outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#9-sort-the-indicator-outline)
+10. [Search the indicator outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#10-search-the-indicator-outline)
+
 ***
 
 #### 1. Open the indicator view
@@ -330,7 +343,7 @@ Each **filter** has the following components:
 
 2. Enter a search string ```execute``` in the Search input box and then press ```return```
 
-   The search status will show ```(1 of 6)```, meaning that six occurrences of ```execute``` in the outline are found and the current search position is at the first occurrence.  The current occurrence is highlighted red, and the remaining occurrence is highlighted yellow.
+   When the search status shows ```(1 of 6)```, it means that six occurrences of ```execute``` in the outline are found and the current search position is at the first occurrence.  The current occurrence is highlighted red, and the remaining occurrence is highlighted yellow.
 
 3. Press ```return``` or click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/next.png) to navigate to the next occurrence
 
