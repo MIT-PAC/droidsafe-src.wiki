@@ -6,7 +6,7 @@
 4. [Nodes in the indicator outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#4-nodes-in-the-indicator-outline)
 5. [Select a method node from the indicator outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#5-select-a-method-node-from-the-indicator-outline)
 6. [Change the node labels in the indicator outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#6-change-the-node-labels-in-the-indicator-outline)
-7. [Change the node visibility according to the node type](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#7-change-the-node-visibility-according-to-the-node-type)
+7. [Change the node visibility using type visibility control](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#7-change-the-node-visibility-using-type-visibility-control)
 8. [Change the node visibility using filters](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#8-change-the-node-visibility-using-filters)
 9. [Sort the indicator outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#9-sort-the-indicator-outline)
 10. [Search the indicator outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#10-search-the-indicator-outline)
@@ -109,7 +109,7 @@ The node labels in the indicator outline can be changed to use the *long* versio
 
 ***
 
-#### 7. Change the node visibility according to the node type
+#### 7. Change the node visibility using type visibility control
 
 The node visibility in the indicator outline can be changed via the node type visibility control:
 
