@@ -1,14 +1,21 @@
+##### Contents
 
-### ***
+1. [Open the information flow summary view](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Information-Flow-Summary#1-open-the-information-flow-summary-view)
+2. [Expand or collapse the info flow summary outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Information-Flow-Summary#2-expand-or-collapse-the-info-flow-summary-outline)
+3. [Nodes in the info flow summary outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Information-Flow-Summary#3-nodes-in-the-info-flow-summary-outline)
+4. [Select a sink method node from the info flow summary outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Information-Flow-Summary#4-select-a-sink-method-node-from-the-info-flow-summary-outline)
+5. [Search the info flow summary outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Information-Flow-Summary#5-search-the-info-flow-summary-outline)
 
-### #### 1. Open the information flow summary view
+***
 
-### 1. Click on the tab **Info Flow Summary** in the left window pane to open the info flow summary outline view
+#### 1. Open the information flow summary view
 
-###   ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/PickContacts-infoflow.png)
-###   [**Figure 3**](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/PickContacts-infoflow.png)
+1. Click on the tab **Info Flow Summary** in the left window pane to open the info flow summary outline view
 
-  In [**Figure 3**](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/PickContacts-infoflow.png), the left window pane displays the info flow summary for the app PickContacts. 
+   ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/PickContacts-infoflow.png)
+   [**Figure 3**](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/PickContacts-infoflow.png)
+
+   In [**Figure 3**](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/PickContacts-infoflow.png), the left window pane displays the info flow summary for the app PickContacts. 
 
 
 ***
@@ -17,9 +24,9 @@
 
 Click on the following icons in the toolbar to expand or collapse the info flow summary outline:
 
-* ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/expandall.png) - expanding the outline to show all the levels
+  * ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/expandall.png) - expanding the outline to show all the levels
 
-* ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/collapseall.png) - collapsing the outline to show only the top level
+  * ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/collapseall.png) - collapsing the outline to show only the top level
 
 
 ***
@@ -73,13 +80,13 @@ Clicking on an outline node representing a sink method call will cause the other
 
 1. Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/search.png) in the toolbar
 
-  A search dialog will appear on the top of the info flow summary outline, allowing you to enter search strings and to navigate among the search results.
+   A search dialog will appear on the top of the info flow summary outline, allowing you to enter search strings and to navigate among the search results.
 
     ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/search-dialog.png)
 
 2. Enter a search string ```result``` in the Search input box and then press ```return```
 
-  The search status will show ```(1 of 12)```, meaning that twelve occurrences of ```result``` in the outline are found and the current search position is at the first occurrence.  The current occurrence is highlighted red, and the remaining occurrence is highlighted yellow.
+   When the search status shows ```(1 of 12)```, it means that twelve occurrences of ```result``` in the outline are found and the current search position is at the first occurrence.  The current occurrence is highlighted red, and the remaining occurrence is highlighted yellow.
 
 3. press ```return``` or click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/next.png) to navigate to the next occurrence
 
