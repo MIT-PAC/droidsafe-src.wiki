@@ -1,3 +1,17 @@
+##### Contents
+
+1. [Open the security spec outline view](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Security-Specification#1-open-the-security-spec-outline-view)
+2. [Expand or collapse the security spec outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Security-Specification#2-expand-or-collapse-the-security-spec-outline)
+3. [Nodes in the security spec outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Security-Specification#3-nodes-in-the-security-spec-outline)
+4. [The information flow indicator in the security spec outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Security-Specification#4-the-information-flow-indicator-in-the-security-spec-outline)
+5. [Select a node from the security spec outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Security-Specification#5-select-a-node-from-the-security-spec-outline)
+6. [Multiple occurrences of an entry point or a API method call](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Security-Specification#6-multiple-occurrences-of-an-entry-point-or-a-api-method-call)
+7. [Change the node labels in the security spec outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Security-Specification#7-change-the-node-labels-in-the-security-spec-outline)
+8. [Sort the security spec outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Security-Specification#8-sort-the-security-spec-outline)
+9. [Change the type of nodes to display at the top level of the security spec outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Security-Specification#9-change-the-type-of-nodes-to-display-at-the-top-level-of-the-security-spec-outline)
+10. [Search the security spec outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Security-Specification#10-search-the-security-spec-outline)
+
+
 ***
 
 #### 1. Open the security spec outline view
@@ -124,7 +138,9 @@
 
 2. Enter a search string ```onclick``` in the Search input box and then press ```return```
 
-  A case-insensitive search will be performed on the security spec outline. When finished, the search status will show ```(1 of 8)```, meaning that eight occurrences of ```onclick``` in the outline are found and the current search position is at the first occurrence.  The current occurrence is highlighted red, and the remaining occurrences are highlighted yellow.
+  A case-insensitive search will be performed on the security spec outline. 
+
+  When the search status shows ```(1 of 8)```, it means that eight occurrences of ```onclick``` in the outline are found and the current search position is at the first occurrence. The current occurrence is highlighted red, and the remaining occurrences are highlighted yellow.
 
 3. Press ```return``` or click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/next.png) to navigate to the next occurrence
 
