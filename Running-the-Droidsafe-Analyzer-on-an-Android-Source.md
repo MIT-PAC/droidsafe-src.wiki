@@ -31,7 +31,7 @@ We will use this app as an example to walk through the steps of the running the 
       ```
       so that ```NAME``` is set to the name of the Android app.
 
-2. **Running the Droidsafe static analyzer on the Android app with source using a make command**
+2. **Running the Droidsafe static analyzer on the Android app with source using make command**
 
     ```
     make specdump
