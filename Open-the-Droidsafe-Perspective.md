@@ -4,7 +4,7 @@ In Eclipse, open the **Droidsafe** perspective:
 
 The **Droidsafe** perspective is designed for working with Android apps that have been analyzed by the Droidsafe static analyzer.  It consists of a Package Explorer, an editor area, a Java Outline, and some Droidsafe-specific views for displaying Droidsafe analysis results for the currently selected Android project.
 
-  ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/droidsafe-perspective.png)
+  ![](images/droidsafe-perspective.png)
   **[Figure 1]**
 
 **[Figure 1]** shows the Droidsafe perspective when no Android project has been selected.  
