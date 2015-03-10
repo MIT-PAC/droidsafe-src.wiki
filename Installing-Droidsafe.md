@@ -1,11 +1,11 @@
 Installing Droidsafe consists of two steps:
 
-1. [Installing the Droidsafe Analyzer](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installing-the-Droidsafe-Analyzer)
+1. [Installing the Droidsafe Analyzer](Installing-the-Droidsafe-Analyzer)
 
-2. [Installing the Droidsafe Eclipse Plugin](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installing-the-Droidsafe-Eclipse-Plugin)
+2. [Installing the Droidsafe Eclipse Plugin](Installing-the-Droidsafe-Eclipse-Plugin)
 
 ***
 
-Previous section: [Requirements](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Requirements)
+Previous section: [Requirements](Requirements)
 
-Next section: [Installing the Droidsafe Analyzer](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installing-the-Droidsafe-Analyzer)
+Next section: [Installing the Droidsafe Analyzer](Installing-the-Droidsafe-Analyzer)

@@ -6,4 +6,4 @@ The DroidSafe project develops novel program analysis techniques to diagnose and
 
 ***
 
-Next section: [Getting Started](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Getting-Started)
+Next section: [Getting Started](Getting-Started)

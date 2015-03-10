@@ -12,6 +12,6 @@ Creating an Android project will cause this new project to be selected.  When a 
 
 ***
 
-Previous section: [Open the Droidsafe Perspective](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Open-the-Droidsafe-Perspective)
+Previous section: [Open the Droidsafe Perspective](Open-the-Droidsafe-Perspective)
 
-Next section: [Inspect the Security Specification](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Security-Specification)
+Next section: [Inspect the Security Specification](Inspect-the-Security-Specification)

@@ -23,6 +23,6 @@ At the bottom, there are an editor area for displaying the source code and a Jav
 
 ***
 
-Previous section: [Running the Droidsafe Analyzer on an Android APK](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Running-the-Droidsafe-Analyzer-on-an-Android-APK)
+Previous section: [Running the Droidsafe Analyzer on an Android APK](Running-the-Droidsafe-Analyzer-on-an-Android-APK)
 
-Next section: [Create or Select an Android Project](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Create-or-Select-an-Android-Project)
+Next section: [Create or Select an Android Project](Create-or-Select-an-Android-Project)

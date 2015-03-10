@@ -46,7 +46,7 @@
 
   * **DROIDSAFE_SRC_HOME**
 
-    This environment variable should be set after you have cloned the Droidsafe repository. It should be set to the root directory of the local Droidsafe repository. See [Installing the Droidsafe Analyzer](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installing-Droidsafe) for further details.
+    This environment variable should be set after you have cloned the Droidsafe repository. It should be set to the root directory of the local Droidsafe repository. See [Installing the Droidsafe Analyzer](Installing-Droidsafe) for further details.
 
   * **DROIDSAFE_MEMORY** (optional)
 
@@ -58,6 +58,6 @@ will allow the Droidsafe static analyzer to run with a maximum of 32 gigabytes o
 
 ***
 
-Previous section: [Overview](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Home)
+Previous section: [Overview](Home)
 
-Next section: [Installing Droidsafe](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installing-Droidsafe)
+Next section: [Installing Droidsafe](Installing-Droidsafe)

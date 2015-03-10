@@ -15,6 +15,6 @@ To install the Droidsafe static analyzer you need git and ant.
 
 ***
 
-Previous section: [Requirements](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Requirements)
+Previous section: [Requirements](Requirements)
 
-Next section: [Installing the Droidsafe Eclipse Plugin](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installing-the-Droidsafe-Eclipse-Plugin)
+Next section: [Installing the Droidsafe Eclipse Plugin](Installing-the-Droidsafe-Eclipse-Plugin)
