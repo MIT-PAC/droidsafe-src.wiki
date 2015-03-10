@@ -1,7 +1,7 @@
 ##Contents##
 
 * [Requirements](Requirements)
-* [Installing Droidsafe](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installing-Droidsafe)
+* [Installing Droidsafe](Installing-Droidsafe)
   * [Installing the Droidsafe Analyzer](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installing-the-Droidsafe-static-Analyzer)
   * [Installing the Droidsafe Eclipse Plugin](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installing-the-Droidsafe-Eclipse-Plugin)
 * [Using Droidsafe to Analyze an Android Application](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Using-Droidsafe-to-Analyze-an-Android-Application)
