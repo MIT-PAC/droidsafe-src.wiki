@@ -4,21 +4,21 @@ source code.
 
 ##### Contents
 
-1. [Tainted Data Indication](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Source-Code#1-tainted-data-indication)
-2. [View Taint Sources](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Source-Code#2-view-taint-sources)
-3. [Filter Taint Sources](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Source-Code#3-filter-taint-sources)
-4. [View Call Graphs](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Source-Code#4-view-call-graphs)
-5. [Dead Code Indication](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Source-Code#5-dead-code-indication)
+1. [Tainted Data Indication](Inspect-the-Source-Code#1-tainted-data-indication)
+2. [View Taint Sources](Inspect-the-Source-Code#2-view-taint-sources)
+3. [Filter Taint Sources](Inspect-the-Source-Code#3-filter-taint-sources)
+4. [View Call Graphs](Inspect-the-Source-Code#4-view-call-graphs)
+5. [Dead Code Indication](Inspect-the-Source-Code#5-dead-code-indication)
 
 
 ***
 
 #### 1. Tainted Data Indication
 
-![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/PickContacts-editor.png)
-[**Figure 5**](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/PickContacts-editor.png)
+![](images/PickContacts-editor.png)
+[**Figure 5**](images/PickContacts-editor.png)
 
-[**Figure 5**](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/PickContacts-editor.png) shows the editor content when 
+[**Figure 5**](images/PickContacts-editor.png) shows the editor content when 
 an API sink method call
 
       ```
@@ -28,11 +28,11 @@ is selected from a Droidsafe outline view (e.g. **Security Spec Outline** or **I
 the editor reveals and highlights the location for the API sink method call in the source file ```PickContact.java'''. 
 In addition, tainted data in the source file are indicated in three parts of the editor:
 
-* In the editing area, tainted local variables and field references are highlighted brown (e.g. ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/taint-highlighted-text.png))
+* In the editing area, tainted local variables and field references are highlighted brown (e.g. ![](images/taint-highlighted-text.png))
 
-* On the vertical ruler to the left of the editing area, *taint* decorator ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/taint-vertical-ruler.png) are shown at tainted lines
+* On the vertical ruler to the left of the editing area, *taint* decorator ![](images/taint-vertical-ruler.png) are shown at tainted lines
 
-* On the overview ruler to the right of the editing area, *taint* decorator ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/taint-overview-ruler.png) are shown at tainted locations relative to the enrire source file
+* On the overview ruler to the right of the editing area, *taint* decorator ![](images/taint-overview-ruler.png) are shown at tainted locations relative to the enrire source file
 
 ***
 
@@ -46,7 +46,7 @@ Taint sources can be viewed in two ways:
 
    For example, hovering over the tainted local variable ```txt``` on line 142 of PickContact.java, the tooltip will show
 
-   ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/taint-sources-tooltip.png)
+   ![](images/taint-sources-tooltip.png)
 
    It first lists all the taint source categories, then for each taint category it lists the source method calls.
 
@@ -58,13 +58,13 @@ Taint sources can be viewed in two ways:
 
    2. Right click anywhere in the editing area to bring up an editor context menu for the selected tainted local variable ``txt`
 
-      ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/editor-context-menu.png)
+      ![](images/editor-context-menu.png)
 
    3. Select **[Droidsafe] Show Taint Sources** from the context menu
 
       This will add a new tab **Taint Sources** to the bottom right window pane, and displays the taint sources as an outline.
 
-      ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/taint-sources-outline.png)
+      ![](images/taint-sources-outline.png)
 
    4. Click on the source method call 
       ```
@@ -83,7 +83,7 @@ Filtering taint sources allows the analyst to focus on a subset of information f
 
 2. Select **[Droidsafe] Filter Taint Sources** from the context menu
 
-   ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/filter-taint-sources.png)
+   ![](images/filter-taint-sources.png)
 
    The popup window contains two levels of display. The first level shows all the information source categories for the current project. The second level shows the 
    information source method calls for each source category. Above figure shows the fully expanded content for our example. 
@@ -103,7 +103,7 @@ Filtering taint sources allows the analyst to focus on a subset of information f
 
      The tooltip will show the filtered taint sources:
 
-     ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/taint-sources-tooltip-filtered.png)
+     ![](images/taint-sources-tooltip-filtered.png)
 
    * The **Taint Sources** outline on the right hand side of the editor will be updated to contain only the filteted taint sources.
 
@@ -136,7 +136,7 @@ edges between application methods through API methods.
      This will add a new tab **Call Graph** to the bottom right window pane, and displays the callee graph for the
      selected call as an outline.
 
-     ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/callee-graph.png)
+     ![](images/callee-graph.png)
 
      The top level nodes are the (collapsed) call targets of the selected call. In this case, there is one target
        ```
@@ -162,7 +162,7 @@ edges between application methods through API methods.
 
      This will display the caller graph for the selection method as an outline in the **Call Graph** view in the bottom right window pane.
 
-     ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/caller-graph.png)
+     ![](images/caller-graph.png)
 
      The top level node represents the selected method.
        ```
@@ -173,7 +173,7 @@ edges between application methods through API methods.
        android.app.Activity: void startActivityForResult(android.content.Intent,int)
        ```
      
-  4. Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/expandall.png) in the toolbar of the **Call Graph** 
+  4. Click on ![](images/expandall.png) in the toolbar of the **Call Graph** 
      view to expand the caller graph to show all levels
 
   5. Select a method node from the **Call Graph** outline, the Droidsafe views and the editor will be updated accordingly:
@@ -189,8 +189,8 @@ edges between application methods through API methods.
 Unreachable methods are indicated in the editor by highlighting the code in dark grey. For example, the method
 ```setDeviceID(String)``` in PickContact.java is unreachable.  It is highlighted in the editor as shown below:
 
-![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/dead-code.png)
+![](images/dead-code.png)
 
 
-Previous section: [Inspect the Indicators](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators)
+Previous section: [Inspect the Indicators](Inspect-the-Indicators)
 

@@ -1,15 +1,15 @@
 ##### Contents
 
-1. [Open the indicator view](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#1-open-the-indicator-view)
-2. [Switch the indicator view](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#2-switch-the-indicator-view)
-3. [Expand or collapse the indicator outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#3-expand-or-collapse-the-indicator-outline)
-4. [Nodes in the indicator outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#4-nodes-in-the-indicator-outline)
-5. [Select a method node from the indicator outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#5-select-a-method-node-from-the-indicator-outline)
-6. [Change the node labels in the indicator outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#6-change-the-node-labels-in-the-indicator-outline)
-7. [Change the node visibility using type visibility control](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#7-change-the-node-visibility-using-type-visibility-control)
-8. [Change the node visibility using filters](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#8-change-the-node-visibility-using-filters)
-9. [Sort the indicator outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#9-sort-the-indicator-outline)
-10. [Search the indicator outline](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Indicators#10-search-the-indicator-outline)
+1. [Open the indicator view](Inspect-the-Indicators#1-open-the-indicator-view)
+2. [Switch the indicator view](Inspect-the-Indicators#2-switch-the-indicator-view)
+3. [Expand or collapse the indicator outline](Inspect-the-Indicators#3-expand-or-collapse-the-indicator-outline)
+4. [Nodes in the indicator outline](Inspect-the-Indicators#4-nodes-in-the-indicator-outline)
+5. [Select a method node from the indicator outline](Inspect-the-Indicators#5-select-a-method-node-from-the-indicator-outline)
+6. [Change the node labels in the indicator outline](Inspect-the-Indicators#6-change-the-node-labels-in-the-indicator-outline)
+7. [Change the node visibility using type visibility control](Inspect-the-Indicators#7-change-the-node-visibility-using-type-visibility-control)
+8. [Change the node visibility using filters](Inspect-the-Indicators#8-change-the-node-visibility-using-filters)
+9. [Sort the indicator outline](Inspect-the-Indicators#9-sort-the-indicator-outline)
+10. [Search the indicator outline](Inspect-the-Indicators#10-search-the-indicator-outline)
 
 ***
 
@@ -37,12 +37,12 @@ To open the current indicator view for the example,
 
 To switch to the "Call Graphs from Entry Points" indicator view,
 
-1. Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Switch Indicator** > **user_call_graph.json**
+1. Click on ![](images/menu.png) in the toolbar, then **Switch Indicator** > **user_call_graph.json**
 
-![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/PickContacts-indicator.png)
-[**Figure 4**](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/PickContacts-indicator.png)
+![](images/PickContacts-indicator.png)
+[**Figure 4**](images/PickContacts-indicator.png)
 
-In [**Figure 4**](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/PickContacts-indicator.png), the left window pane displays the **Call Graphs from Entry Points** indicator outline for the app ```PickContacts```. 
+In [**Figure 4**](images/PickContacts-indicator.png), the left window pane displays the **Call Graphs from Entry Points** indicator outline for the app ```PickContacts```. 
 
 ***
 
@@ -50,9 +50,9 @@ In [**Figure 4**](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images
 
 Click on the following icons in the toolbar to expand or collapse the indicator outline:
 
-* ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/expandall.png) - expanding the outline to show all the levels
+* ![](images/expandall.png) - expanding the outline to show all the levels
 
-* ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/collapseall.png) - collapsing the outline to show only the top level
+* ![](images/collapseall.png) - collapsing the outline to show only the top level
 
 ***
 
@@ -85,7 +85,7 @@ Clicking on an outline node representing a method or method call will cause the 
 * **Points To Info** view - shows the points-to analysis results computed for this method or method call.
 * **Editor** - reveals and highlights the file location corresponding to this method or method call.
 
-  [**Figure 4**](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/PickContacts-indicator.png)
+  [**Figure 4**](images/PickContacts-indicator.png)
  shows the updated contents in the other Droidsafe views and in the editor when a node representing the method call
   ```
   AbstractHttpClient: HttpResponse execute(HttpUriRequest)
@@ -98,11 +98,11 @@ Clicking on an outline node representing a method or method call will cause the 
 
 The node labels in the indicator outline can be changed to use the *long* version of the method signatures and to show values of some selected attributes.
 
-1. Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Label** > **Use Long Label**
+1. Click on ![](images/menu.png) in the toolbar, then **Label** > **Use Long Label**
 
     This will change the method node labels in the indicator outline to the *long* version of the method signatures.
 
-2. Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Label** > **Show score**
+2. Click on ![](images/menu.png) in the toolbar, then **Label** > **Show score**
 
     This will add the value of the ```score``` attribute, e.g. ```(score=6)```,
  to each node label.
@@ -113,11 +113,11 @@ The node labels in the indicator outline can be changed to use the *long* versio
 
 The node visibility in the indicator outline can be changed via the node type visibility control:
 
-1. Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Label** > **Visibility**
+1. Click on ![](images/menu.png) in the toolbar, then **Label** > **Visibility**
 
    The visibility menu contains two types : ```call-chain``` and ```syscall```, and both types are checked.
 
-   ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/visibility.png)
+   ![](images/visibility.png)
 
    It means that the nodes of both types ```call-chain``` and ```syscall``` are currently visible.
 
@@ -185,14 +185,14 @@ Each **filter** has the following components:
 
        This will bring up a menu of attribute names for the selected JSON object.
 
-       ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/new-filter-1.png)
+       ![](images/new-filter-1.png)
 
        Select **signature** from the attribute menu.
 
        The *value* box in the boolean clause will contain ```<java.lang.Object: void finalize()>```
        which is the signature value for the selected JSON object
  
-       ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/new-filter-2.png)
+       ![](images/new-filter-2.png)
 
     3. Click on **Finish**
 
@@ -209,7 +209,7 @@ Each **filter** has the following components:
 
     2. Click on the second radio button ```include (if true for node and all parents)``` of the first radio button group to choose the *include* command
 
-    3. Click on the *remove* button ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/remove-button.png) 
+    3. Click on the *remove* button ![](images/remove-button.png) 
        at the end of the first boolean clause.
 
        This will remove the clause ```type = ...```
@@ -241,7 +241,7 @@ Each **filter** has the following components:
 
     2. Click on the third radio button **include (if true for any children)** of the first radio button group to choose the *show* command
 
-    3. Click on the *remove* button ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/remove-button.png) 
+    3. Click on the *remove* button ![](images/remove-button.png) 
        at the end of the second boolean clause.
 
        This will remove the clause ```calls = ...```
@@ -259,11 +259,11 @@ Each **filter** has the following components:
 
    * **View the filters**
 
-     1. Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Filters...**
+     1. Click on ![](images/menu.png) in the toolbar, then **Filters...**
 
         This will display the current list of filters as shown below:
 
-        ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/filters.png)
+        ![](images/filters.png)
 
    * **Edit a filter**
 
@@ -275,11 +275,11 @@ Each **filter** has the following components:
 
         A new window will pop up, allowing you to edit the filter.
 
-        ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/edit-filter.png)
+        ![](images/edit-filter.png)
 
      2. Change the content of the *value* box from 5 to 6.
 
-     3. Click on the *add* button ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/add-button.png) 
+     3. Click on the *add* button ![](images/add-button.png) 
         at the end of the single boolean clause.
 
         This will add a new empty boolean clause to be entered.
@@ -299,7 +299,7 @@ Each **filter** has the following components:
 
    * **Disable a filter**
 
-     1. Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/checked.gif) , the 
+     1. Click on ![](images/checked.gif) , the 
         the *Enabled* checkbox, for the first filter
         ```
         exclude (type = syscall and signature=<java.lang.Object: void finalize()>)
@@ -327,7 +327,7 @@ Each **filter** has the following components:
 
 #### 9. Sort the indicator outline
 
-1. Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/menu.png) in the toolbar, then **Sort by** > **score**
+1. Click on ![](images/menu.png) in the toolbar, then **Sort by** > **score**
 
     This will sort the nodes at each level in descending order of the ```score``` attribute values.
 
@@ -335,24 +335,24 @@ Each **filter** has the following components:
 
 #### 10. Search the indicator outline
 
-1. Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/search.png) in the toolbar
+1. Click on ![](images/search.png) in the toolbar
 
     A search dialog will appear on the top of the info indicator outline, allowing you to enter search strings and to navigate among the search results.
 
-    ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/search-dialog.png)
+    ![](images/search-dialog.png)
 
 2. Enter a search string ```execute``` in the Search input box and then press ```return```
 
    When the search status shows ```(1 of 6)```, it means that six occurrences of ```execute``` in the outline are found and the current search position is at the first occurrence.  The current occurrence is highlighted red, and the remaining occurrence is highlighted yellow.
 
-3. Press ```return``` or click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/next.png) to navigate to the next occurrence
+3. Press ```return``` or click on ![](images/next.png) to navigate to the next occurrence
 
-4. Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/prev.png) to navigate to the previous occurrence
+4. Click on ![](images/prev.png) to navigate to the previous occurrence
 
-5. Click on ![](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/images/close.gif) to exit search.
+5. Click on ![](images/close.gif) to exit search.
 
 ***
 
-Previous section: [Inspect the Information Flow summary](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Information-Flow-summary)
+Previous section: [Inspect the Information Flow summary](Inspect-the-Information-Flow-summary)
 
-Next section: [Inspect the Source Code](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Inspect-the-Source-Code)
+Next section: [Inspect the Source Code](Inspect-the-Source-Code)

@@ -6,12 +6,12 @@ To run the Droidsafe static analyzer on an Android app, we will do the following
 
 The commands used in these steps depend on whether the Android app comes with source or not.  In the following sections, we will walk through the steps using a simple example.
 
-* [Running the Droidsafe Analyzer on an Android Source](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Running-the-Droidsafe-Analyzer-on-an-Android-Source)
-* [Running the Droidsafe Analyzer on an Android APK](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Running-the-Droidsafe-Analyzer-on-an-Android-APK)
+* [Running the Droidsafe Analyzer on an Android Source](Running-the-Droidsafe-Analyzer-on-an-Android-Source)
+* [Running the Droidsafe Analyzer on an Android APK](Running-the-Droidsafe-Analyzer-on-an-Android-APK)
 
 ***
 
-Previous section: [Installing the Droidsafe Eclipse Plugin](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Installing-the-Droidsafe-Eclipse-Plugin)
+Previous section: [Installing the Droidsafe Eclipse Plugin](Installing-the-Droidsafe-Eclipse-Plugin)
 
-Next section: * [Running the Droidsafe Analyzer on an Android Source](https://github.mit.edu/PAC-DroidSafe/droidsafe-src/wiki/Running-the-Droidsafe-Analyzer-on-an-Android-Source)
+Next section: * [Running the Droidsafe Analyzer on an Android Source](Running-the-Droidsafe-Analyzer-on-an-Android-Source)
 
